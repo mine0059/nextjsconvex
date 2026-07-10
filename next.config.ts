@@ -11,7 +11,9 @@ const nextConfig: NextConfig = {
         port: '',
       },
       {
-        hostname: 'vivid-greyhound-73.convex.cloud',
+        //development url
+        // hostname: 'vivid-greyhound-73.convex.cloud',
+        hostname: 'curious-peccary-255.convex.cloud',
         protocol: 'https',
         port: '',
       },
